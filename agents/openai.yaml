@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研问题验证与创新探索"
+  short_description: "用文献边界、基线实验和工程反证筛选真实问题，再验证创新方法"
+  default_prompt: "请用 $research-problem-validator 评估这个研究方向，先验证已有方法在现实约束下的失效，再判断是否值得提出新方法。"
